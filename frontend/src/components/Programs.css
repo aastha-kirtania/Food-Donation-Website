@@ -1,0 +1,83 @@
+.programs-section {
+  padding: 6rem 2rem;
+}
+
+.programs-header {
+  margin-bottom: 4rem;
+}
+
+.programs-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.programs-header p {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.program-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--border);
+}
+
+.program-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.program-image {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.donor-bg {
+  background-color: #FFF3E0;
+  /* Add subtle background pattern or actual image here */
+  background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+}
+
+.ngo-bg {
+  background-color: #E3F2FD;
+  background-image: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+}
+
+.program-content {
+  padding: 2.5rem;
+}
+
+.program-content h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.program-content p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.program-features {
+  margin-bottom: 2rem;
+}
+
+.program-features li {
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}

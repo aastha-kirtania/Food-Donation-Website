@@ -1,0 +1,113 @@
+.storyline-section {
+  padding: 6rem 2rem;
+  background-color: var(--primary-light);
+  border-radius: var(--radius-lg);
+  margin: 4rem auto;
+}
+
+.story-timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.story-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: linear-gradient(to bottom, var(--primary), var(--secondary));
+  transform: translateX(-50%);
+  border-radius: 4px;
+}
+
+.story-step {
+  position: relative;
+  width: 50%;
+  padding: 2rem 3rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.story-step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.story-step.left {
+  left: 0;
+  text-align: right;
+}
+
+.story-step.right {
+  left: 50%;
+  text-align: left;
+}
+
+.story-icon {
+  position: absolute;
+  top: 50%;
+  width: 60px;
+  height: 60px;
+  background: var(--white);
+  border: 4px solid var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  z-index: 2;
+  transform: translateY(-50%);
+  box-shadow: var(--shadow-md);
+}
+
+.story-step.left .story-icon { right: -30px; }
+.story-step.right .story-icon { left: -30px; }
+
+.story-content {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.story-content::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  background: var(--white);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.story-step.left .story-content::after {
+  right: -10px;
+}
+
+.story-step.right .story-content::after {
+  left: -10px;
+}
+
+.story-content h3 {
+  font-size: 1.5rem;
+  color: var(--primary-hover);
+  margin-bottom: 0.5rem;
+}
+
+.story-content p {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .story-line { left: 30px; }
+  .story-step { width: 100%; padding-left: 80px; padding-right: 0; text-align: left; }
+  .story-step.left { left: 0; }
+  .story-step.right { left: 0; }
+  .story-icon { left: 0 !important; }
+  .story-content::after { display: none; }
+}

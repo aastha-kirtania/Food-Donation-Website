@@ -1,0 +1,10 @@
+{
+  "name": "food-donation-platform",
+  "version": "1.0.0",
+  "description": "Online Food Donation Platform",
+  "scripts": {
+    "frontend": "npm run dev --prefix frontend",
+    "backend": "npm start --prefix backend",
+    "dev": "npx --yes concurrently \"npm run frontend\" \"npm run backend\""
+  }
+}

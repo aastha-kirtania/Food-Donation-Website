@@ -1,0 +1,225 @@
+/* CONTACT PAGE - Yellow, Grey & Black Theme */
+.contact-page {
+    /* Using standard white background as base */
+    background-color: #f9fafb; /* Light grey base */
+    min-height: calc(100vh - 80px); /* Account for navbar */
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background Curve */
+.contact-bg-curve {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60vh;
+    background: linear-gradient(135deg, #111827 0%, #374151 100%); /* Black and dark grey gradient */
+    color: white;
+    z-index: 0;
+    border-bottom-left-radius: 50% 15%;
+    border-bottom-right-radius: 50% 15%;
+}
+
+.contact-container {
+    position: relative;
+    z-index: 10;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Section */
+.contact-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 4rem;
+    padding-top: 2rem;
+}
+
+.contact-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: 0.02em;
+    color: #fbbf24; /* Yellow title pop */
+}
+
+.contact-header p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #d1d5db; /* Light grey text */
+    line-height: 1.6;
+}
+
+.contact-header a {
+    color: #fbbf24;
+    text-decoration: underline;
+}
+
+/* 2-Column Split Layout */
+.contact-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+@media (max-width: 1000px) {
+    .contact-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Left Column: Info & Illustration */
+.contact-info-section {
+    flex: 1;
+    max-width: 500px;
+}
+
+.contact-envelope-img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 3rem;
+    /* Subtle float */
+    animation: simple-float 6s ease-in-out infinite;
+}
+
+.contact-details {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.contact-details h2 {
+    font-size: 1.8rem;
+    color: #111827;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 0.5rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-icon {
+    width: 40px;
+    height: 40px;
+    background: #fdf6e3;
+    color: #fbbf24;
+    border: 1px solid #fde68a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+.info-text p {
+    margin: 0;
+    color: #374151;
+    font-weight: 500;
+}
+
+.info-text span {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+/* Right Column: The Form */
+.contact-form-section {
+    flex: 1;
+    max-width: 550px;
+    width: 100%;
+    background: white;
+    border-radius: 1.5rem;
+    padding: 3rem 2.5rem;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group.split {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-group.split > div {
+    flex: 1;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.2s;
+    color: #111827;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #fbbf24; /* yellow outline */
+    box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.2);
+    background: white;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-send {
+    background-color: #fbbf24; /* Yellow button */
+    color: #111827; /* Near black text */
+    padding: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(251, 191, 36, 0.3);
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-top: 1rem;
+}
+
+.btn-send:hover {
+    background-color: #f59e0b;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(251, 191, 36, 0.4);
+}
+
+.privacy-notice {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #9ca3af;
+    margin-top: 1.5rem;
+    line-height: 1.4;
+}
+
+@keyframes simple-float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
